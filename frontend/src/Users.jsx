@@ -7,7 +7,7 @@ const Users = () => {
   const [users, setUsers] = useState([]);
 
   useEffect(()=>{
-       axios.get('http://localhost:3000').then(
+       axios.get('https://mern-crud-backend.onrender.com').then(
         result=>setUsers(result.data)
         .catch(err=>console.log(err))
         
@@ -17,7 +17,7 @@ const Users = () => {
   },[])
 
   const handleDelete=(id)=>{
-    axios.delete('http://localhost:3000/deleteUser/'+id)
+    axios.delete('https://mern-crud-backend.onrender.com/'+id)
     .then(
         res =>{console.log(res)
           window.location.reload()

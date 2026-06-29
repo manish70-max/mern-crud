@@ -10,6 +10,8 @@ app.use(cors());
 app.use(express.json());
 
 // Database Connection
+
+
 mongoose
   .connect("mongodb://127.0.0.1:27017/CRUD")
   .then(() => console.log("MongoDB Connected"))

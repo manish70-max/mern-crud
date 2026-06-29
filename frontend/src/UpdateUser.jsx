@@ -11,7 +11,7 @@ const UpdateUser = () => {
       const {id}=useParams()
        const Submit =(e)=>{
         e.preventDefault()
-        axios.get("http://localhost:3000/getUser"+id).
+        axios.get("https://mern-crud-backend.onrender.com/getUser"+id).
         then(result=>{console.log(result)
           setName(result.data.name)
           setEmail(result.data.email)
